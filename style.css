@@ -1,0 +1,18 @@
+/*reset básico*/
+*{
+    box-sizing: border-box; /*serve para ativar o modelo de caixa dentro do meu site, assim eu consigo definir: margin, border e padding*/
+    margin: 0%;
+    padding: 0%;
+}
+div {
+    display: inline-block;
+    background-color: blueviolet; /*mudar a cor de fundo*/
+    width: 400px; 
+    height: 300px;
+    margin-bottom: 50px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: solid 10px; 
+    padding: 20px;
+    text-align: center;
+}
